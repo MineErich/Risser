@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="de">
+
+<head>
+    <title>Risser</title>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <link rel="stylesheet" href="assets/styles/pico.blue.min.css">
+    <link rel="stylesheet" href="src/styles/header.css">
+    <link rel="stylesheet" href="src/styles/landingpage.css">
+    <link rel="icon" type="image/x-icon" href="favicon.ico">
+    <link rel="image_src" href="favicon.ico" />
+    <meta name="description"
+        content="Microblogging system based on RSS. Impractical, old-fashioned, useless.">
+    <meta name="robots" content="index, follow">
+</head>
+
+<body class="container">
+    <header>
+        <nav>
+            <ul>
+                <li><h1><a id="header_title" href="index.html">Risser</a></h1></li>
+                <li><h3 id="header_subtitle">Impractical, old-fashioned, useless.</h3></li>
+            </ul>
+            <ul>
+                <li><button class="outline secondary" aria-label="toggle theme"><img id="img_dm" src="assets/icons/darkmode.svg" alt="toggle theme"></button></li>
+                <li>
+                    <details class="dropdown">
+                        <summary role="button" class="outline secondary">More</summary>
+                        <ul dir="rtl">
+                            <li><a href="faq.html" aria-label="Link zum FAQ dieses Projekts.">FAQ</a></li>
+                            <li><a href="https://foxicle.de/datenschutzerklaerung.html" aria-label="Privacy Policy">Privacy Policy</a></li>
+                            <li><a href="https://github.com/MineErich/Risser" target="_blank" aria-label="GitHub">GitHub</a></li>
+                        </ul>
+                    </details>
+                </li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <article>
+            <h1>What to expect</h1>
+            <p>How about a microblogging system that’s completely decentralized: every account requires its own server.</p>
+            <p>Posts are delivered as an RSS feed, and you can only subscribe to accounts if you know the account’s RSS URL.</p>
+            <p>Sounds impractical? Yes!</p>
+            <p>Does RSS sound outdated? No... Yes...</p>
+            <p>Is it useless? Absolutely!</p>
+        </article>
+        <article>
+            <h1>Feed</h1>
+            <p>Lorem ipsum dolor, sit amet consectetur adipisicing elit. Quidem, vero consequatur adipisci nam dignissimos deleniti rem odio sunt atque quasi ipsa tempore fugiat impedit totam doloribus odit nostrum at laborum!</p>
+        </article>
+        
+        <script type="module" src="src/scripts/landingpage.js"></script>
+    </main>
+</body>
+
+</html>
